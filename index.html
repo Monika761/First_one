@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>🍗 Biriyani Spot</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- AOS Animation -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #fff8f0;
+    }
+
+    /* Navbar */
+    .navbar {
+      background: linear-gradient(90deg, #8e0e00, #c31432);
+    }
+
+    .navbar a {
+      color: white !important;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .navbar a:hover {
+      color: #ffd700 !important;
+      transform: scale(1.1);
+    }
+
+    .navbar-toggler {
+      border: 1px solid white;
+    }
+
+    .navbar-toggler-icon {
+      filter: invert(1);
+    }
+
+    /* Hero */
+    .hero {
+      background: url("https://source.unsplash.com/1600x700/?biryani,food") center/cover;
+      height: 70vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .hero h1 {
+      font-size: 60px;
+      color: maroon;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.4);
+      animation: slideDown 1.2s ease;
+    }
+
+    .hero p {
+      color: maroon;
+      font-size: 22px;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.4);
+    }
+
+    @keyframes slideDown {
+      from { transform: translateY(-50px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    /* Mobile hero text fix */
+    @media (max-width: 576px) {
+      .hero h1 {
+        font-size: 38px;
+      }
+      .hero p {
+        font-size: 18px;
+      }
+    }
+
+    /* Cards */
+    .card {
+      border: none;
+      transition: 0.4s;
+    }
+
+    .card:hover {
+      transform: translateY(-12px) scale(1.03);
+      box-shadow: 0px 20px 30px rgba(0,0,0,0.2);
+    }
+
+    /* Gallery */
+    .gallery-img {
+      width: 100%;
+      height: 260px;
+      object-fit: cover;
+      border-radius: 14px;
+      display: block;
+      transition: transform 0.4s ease;
+    }
+
+    .gallery-img:hover {
+      transform: scale(1.06);
+    }
+
+    @media (max-width: 576px) {
+      .gallery-img {
+        height: 200px;
+      }
+    }
+
+    footer {
+      background: #8e0e00;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg">
+  <div class="container">
+    <a class="navbar-brand fw-bold text-white" href="#home">🍗 Biriyani Spot</a>
+
+    <button class="navbar-toggler" type="button"
+      data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto text-center">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+        <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div>
+    <h1>Biriyani Spot</h1>
+    <p>Taste that makes you come back again 🍗</p>
+    <a href="#menu" class="btn btn-warning btn-lg mt-3">View Menu</a>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="container mt-5">
+  <div class="row text-center">
+    <div class="col-12 col-md-4 mb-3" data-aos="fade-up">
+      <div class="card p-4">
+        <h4>🔥 Rich Taste</h4>
+        <p>Traditional spices with royal flavor</p>
+      </div>
+    </div>
+
+    <div class="col-12 col-md-4 mb-3" data-aos="fade-up" data-aos-delay="200">
+      <div class="card p-4">
+        <h4>🍽️ Hygiene</h4>
+        <p>100% clean kitchen & quality food</p>
+      </div>
+    </div>
+
+    <div class="col-12 col-md-4 mb-3" data-aos="fade-up" data-aos-delay="400">
+      <div class="card p-4">
+        <h4>🚀 Fast Service</h4>
+        <p>Quick preparation & delivery</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="container mt-5" id="about">
+  <h2 class="text-center mb-4" data-aos="zoom-in">About Us</h2>
+  <p class="text-center">
+    Biriyani Spot is a popular food destination in Coimbatore,
+    serving delicious and affordable biriyani with authentic taste.
+  </p>
+</section>
+
+<!-- MENU -->
+<section class="container mt-5" id="menu">
+  <h2 class="text-center mb-4" data-aos="zoom-in">Our Special Menu</h2>
+
+  <div class="row">
+    <div class="col-12 col-sm-6 col-md-3 mb-3" data-aos="zoom-in">
+      <div class="card p-3 text-center">
+        <h5>Chicken Biriyani</h5>
+        <p>₹180</p>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-md-3 mb-3" data-aos="zoom-in" data-aos-delay="100">
+      <div class="card p-3 text-center">
+        <h5>Mutton Biriyani</h5>
+        <p>₹250</p>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-md-3 mb-3" data-aos="zoom-in" data-aos-delay="200">
+      <div class="card p-3 text-center">
+        <h5>Egg Biriyani</h5>
+        <p>₹150</p>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-md-3 mb-3" data-aos="zoom-in" data-aos-delay="300">
+      <div class="card p-3 text-center">
+        <h5>Veg Biriyani</h5>
+        <p>₹130</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="container mt-5" id="gallery">
+  <h2 class="text-center mb-4" data-aos="zoom-in">Food Gallery</h2>
+
+  <div class="row">
+    <div class="col-12 col-sm-6 col-md-4 mb-3" data-aos="flip-left">
+      <img src="b1.jpg" class="gallery-img">
+    </div>
+    <div class="col-12 col-sm-6 col-md-4 mb-3" data-aos="flip-left">
+      <img src="b2.jpg" class="gallery-img">
+    </div>
+    <div class="col-12 col-sm-6 col-md-4 mb-3" data-aos="flip-left">
+      <img src="b3.jpg" class="gallery-img">
+    </div>
+    <div class="col-12 col-sm-6 col-md-4 mb-3" data-aos="flip-left">
+      <img src="b4.jpg" class="gallery-img">
+    </div>
+    <div class="col-12 col-sm-6 col-md-4 mb-3" data-aos="flip-left">
+      <img src="b5.jpg" class="gallery-img">
+    </div>
+    <div class="col-12 col-sm-6 col-md-4 mb-3" data-aos="flip-left">
+      <img src="b6.jpg" class="gallery-img">
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="container mt-5" id="contact">
+  <h2 class="text-center mb-4" data-aos="zoom-in">Contact Us</h2>
+  <p class="text-center"><strong>📍 Location:</strong> Coimbatore, Tamil Nadu</p>
+  <p class="text-center"><strong>📞 Phone:</strong> +91 7603909649</p>
+  <p class="text-center"><strong>📧 Email:</strong> biriyanishop@gmail.com</p>
+</section>
+
+<footer>
+  © 2026 Biriyani Spot | Created By <span style="color: chartreuse;">Monika</span> | Coimbatore
+</footer>
+
+<!-- JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 1000,
+    once: true
+  });
+</script>
+
+</body>
+</html>
